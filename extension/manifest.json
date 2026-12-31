@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ima 对话整理助手",
+  "version": "2.1.3",
+  "version_name": "2.1.3 本地测试版",
+  "description": "在 ima 网页版选择一个知识库，按日期整理问答并导出 Markdown 或离线 HTML。",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "background": {"service_worker": "launch.js"},
+  "action": {"default_title": "整理当前 ima 知识库问答"},
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"
+  }
+}

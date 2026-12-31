@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ima 对话整理助手</title><link rel="stylesheet" href="export.css">
+</head><body><main>
+<header><span>ima　 /　对话整理助手</span><small>本地处理</small></header>
+<h1>整理知识库问答</h1>
+<p>保留提问与回答，按北京时间分组，生成可跳转的目录。</p>
+<form id="form" autocomplete="off">
+<fieldset disabled id="controls">
+<label>知识库<select id="kb" required></select></label>
+<button type="button" id="week">最近 7 天（含今天）</button>
+<div class="pair">
+<label>开始日期<input type="date" id="from"></label>
+<label>结束日期<input type="date" id="to"></label>
+</div>
+<div class="pair">
+<label>最近几条<input type="number" id="limit" min="1" step="1" placeholder="全部"></label>
+<label>排列次序<select id="sort"><option value="asc">从早到晚</option><option value="desc">从晚到早</option></select></label>
+</div>
+<label>文件格式<select id="format"><option value="md">Markdown　·　适合编辑</option><option value="html">HTML　·　离线阅读</option></select></label>
+<button id="submit" type="submit">整理并导出</button>
+</fieldset></form>
+<div id="status" role="status" aria-live="polite">正在识别当前知识库…</div>
+<footer>仅在点击导出后读取所选库的问答。请保留原网页和本页，导出期间不要切换账号或知识库。导出文件为明文，请留意下载目录的云同步设置。</footer>
+</main><script type="module" src="export.js"></script></body></html>

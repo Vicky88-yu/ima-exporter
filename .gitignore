@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/PRIVACY.md
+!/extension/
+!/extension/manifest.json
+!/extension/launch.js
+!/extension/export.html
+!/extension/export.css
+!/extension/export.js
+!/extension/collect.js
+!/extension/format.js
